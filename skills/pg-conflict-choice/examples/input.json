@@ -1,0 +1,7 @@
+{
+  "options": [
+    "do nothing",
+    "do update set status = excluded.status"
+  ],
+  "chosen": "do nothing"
+}
